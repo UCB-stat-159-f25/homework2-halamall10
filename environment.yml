@@ -1,0 +1,14 @@
+name: ligo
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10        # pin major.minor
+  - numpy=1.26
+  - scipy=1.11
+  - matplotlib=3.8
+  - h5py=3.10
+  - decorator=4.4      # important: pin major.minor (Binder’s X.Y)
+  - ipykernel=6.29
+  - jupyterlab
+  - pip
