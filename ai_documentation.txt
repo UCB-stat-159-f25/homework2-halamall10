@@ -1,0 +1,32 @@
+Course: Stat 159/259 — Homework 2
+Student: Halasya Malladi (halamall10)
+Repo: halamall10/homework2
+AI/LLM used: ChatGPT
+
+Entry 1: "how do I make a ligotools package and update the notebook import?"
+Model output (key steps used):
+- mkdir -p ligotools
+- git mv readligo.py ligotools/
+- touch ligotools/__init__.py
+- In notebook: change `import readligo as rl` → `from ligotools import readligo as rl`
+- Commit/tag: `git tag -a ligotools-pkg -m "ligotools package stage"`
+
+How I used it:
+- Restructured repo and verified import succeeds.
+
+Entry 2: "fix blackman/tukey errors on new SciPy"
+Model output (used):
+- Add: `from scipy.signal import windows`
+- Replace: `signal.tukey(N, a)` → `windows.tukey(N, a)`
+          `signal.blackman(N)` → `windows.blackman(N)`
+
+How I used it:
+- Updated notebook; “Restart & Run All” completed without errors.
+
+Entry 3: "help with creating an environment" 
+Model output (excerpt used):
+environment.yml (pins are X.Y):
+
+How I used it:
+- Created env, selected kernel in Jupyter, notebook ran locally.
+
